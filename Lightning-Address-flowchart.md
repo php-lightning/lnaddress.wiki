@@ -1,0 +1,1 @@
+<img src="https://github.com/php-lightning/lnaddress/blob/main/images/lnaddr_workflow.png" alt="Lightning Address flowchart">
